@@ -269,3 +269,7 @@ GitHub's anonymous REST API rate limit applies to public status requests. The da
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The repository's MIT license applies to the project code subject to its terms. It does not override third-party licenses or grant rights to external targets, scan data, or customer information.
+
+---
+
+**Ownership certificate:** [ZOP-2026-026](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-026) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
